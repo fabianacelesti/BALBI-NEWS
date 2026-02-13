@@ -1,6 +1,7 @@
 // GNews API Configuration
 const API_KEY = '1c4ae524ee972e5603407913e81e6bdd';
 const API_URL = 'https://gnews.io/api/v4/top-headlines';
+const CORS_PROXY = 'https://api.allorigins.win/raw?url=';
 
 // Category mapping for GNews API
 const categoryMap = {
@@ -22,7 +23,8 @@ function toggleMenu() {
 async function fetchNews(category = 'tutte') {
     try {
         const newsCategory = categoryMap[category] || 'general';
-        const url = `${API_URL}?category=${newsCategory}&lang=it&country=it&max=20&apikey=${API_KEY}`;
+        const apiUrl = `${API_URL}?category=${newsCategory}&lang=it&country=it&max=20&apikey=${API_KEY}`;
+        const url = `${CORS_PROXY}${encodeURIComponent(apiUrl)}`;
         
         const response = await fetch(url);
         const data = await response.json();
