@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Balbina Daily News</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">
+                <div class="logo-icon">📰</div>
+                <span>Balbina Daily News</span>
+            </div>
+            <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+            <nav class="nav" id="nav">
+                <a href="#home">Home</a>
+                <a href="#italia">Italia</a>
+                <a href="#mondo">Mondo</a>
+                <a href="#economia">Economia</a>
+                <a href="#tech">Tech</a>
+                <a href="#sport">Sport</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Breaking News -->
+    <div class="breaking-news">
+        <div class="breaking-news-content">
+            <span class="breaking-badge">ULTIM'ORA</span>
+            <div class="breaking-text">
+                🔴 Nuova scoperta scientifica nel campo dell'energia rinnovabile • 🌍 Conferenza sul clima raggiunge accordo storico • 💼 Mercati finanziari registrano trend positivo • 
+                🔴 Nuova scoperta scientifica nel campo dell'energia rinnovabile • 🌍 Conferenza sul clima raggiunge accordo storico • 💼 Mercati finanziari registrano trend positivo
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Category Tabs -->
+        <div class="category-tabs">
+            <button class="category-tab active" onclick="filterNews('tutte')">Tutte</button>
+            <button class="category-tab" onclick="filterNews('politica')">Politica</button>
+            <button class="category-tab" onclick="filterNews('tecnologia')">Tecnologia</button>
+            <button class="category-tab" onclick="filterNews('scienza')">Scienza</button>
+            <button class="category-tab" onclick="filterNews('sport')">Sport</button>
+            <button class="category-tab" onclick="filterNews('cronaca')">Cronaca</button>
+        </div>
+
+        <!-- News Grid -->
+        <div class="news-grid" id="newsGrid">
+            <!-- Featured Article (will be populated by API) -->
+            <article class="featured-article">
+                <img src="https://via.placeholder.com/800x600?text=Caricamento..." alt="Loading" class="featured-image">
+                <div class="featured-content">
+                    <span class="category-badge">CARICAMENTO</span>
+                    <h1 class="featured-title">Caricamento notizie in corso...</h1>
+                    <p class="featured-excerpt">Le ultime notizie dall'Italia stanno per essere caricate.</p>
+                    <div class="meta-info">
+                        <span>📅 ...</span>
+                        <span>✍️ ...</span>
+                        <span>👁️ ...</span>
+                    </div>
+                </div>
+            </article>
+            <!-- News cards will be dynamically added here by JavaScript -->
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
